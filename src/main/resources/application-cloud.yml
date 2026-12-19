@@ -13,6 +13,9 @@ spring:
         format_sql: false
 
   ai:
+    ollama:
+      embedding:
+        enabled: false
     # Select Google GenAI providers for cloud deployment.
     # Local development continues to use Ollama via the dev profile.
     model:
