@@ -31,14 +31,15 @@ spring:
           model: gemini-embedding-001
           dimensions: 768
 
-  vectorstore:
-    pgvector:
-      index-type: HNSW
-      distance-type: COSINE_DISTANCE
-      dimensions: 768
-      table-name: vector_store
-      schema-name: public
-      initialize-schema: true
+  ai:
+    vectorstore:
+      pgvector:
+        index-type: HNSW
+        distance-type: COSINE_DISTANCE
+        dimensions: 768
+        table-name: vector_store
+        schema-name: public
+        initialize-schema: true
 
   servlet:
     multipart:
