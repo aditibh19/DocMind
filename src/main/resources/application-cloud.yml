@@ -12,26 +12,26 @@ spring:
       hibernate:
         format_sql: false
 
-  # Select Google GenAI providers for cloud deployment.
-  # Local development continues to use Ollama via the dev profile.
-  model:
-    chat: google-genai
-    embedding:
-      text: google-genai
-
-  google:
-    genai:
-      api-key: ${GOOGLE_API_KEY}
-      chat:
-        model: gemini-2.5-flash
-        temperature: 0.2
-      embedding:
-        api-key: ${GOOGLE_API_KEY}
-        text:
-          model: gemini-embedding-001
-          dimensions: 768
-
   ai:
+    # Select Google GenAI providers for cloud deployment.
+    # Local development continues to use Ollama via the dev profile.
+    model:
+      chat: google-genai
+      embedding:
+        text: google-genai
+
+    google:
+      genai:
+        api-key: ${GOOGLE_API_KEY}
+        chat:
+          model: gemini-2.5-flash
+          temperature: 0.2
+        embedding:
+          api-key: ${GOOGLE_API_KEY}
+          text:
+            model: gemini-embedding-001
+            dimensions: 768
+
     vectorstore:
       pgvector:
         index-type: HNSW
