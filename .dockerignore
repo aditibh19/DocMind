@@ -1,0 +1,9 @@
+.git
+.github
+.idea
+.vscode
+target
+frontend
+screenshots
+docs
+*.iml
